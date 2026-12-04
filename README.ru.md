@@ -89,7 +89,7 @@
 
 ## Требования
 
-- **PhotoCraft** с `photocraft-cli` (проверено на **0.5.0**); см. [Платформы](#платформы)
+- **PhotoCraft** с `photocraft-cli` (проверено на **0.23.1**); см. [Платформы](#платформы)
 - Node.js ≥ 20 (входит в Claude Desktop при установке `.mcpb`)
 
 ## Установка
@@ -164,7 +164,7 @@ npm run pack:codex  # zip-плагин для Codex
 Проверка Linux в Docker (сначала распакуйте `photocraft-<версия>-linux-x86_64.tar.gz`):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/путь/к/photocraft-0.5.0-linux-x86_64:/opt/photocraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/путь/к/photocraft-0.23.1-linux-x86_64:/opt/photocraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Лицензия

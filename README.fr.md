@@ -89,7 +89,7 @@ Les coordonnées sont des **pixels depuis le coin supérieur gauche**. Réglages
 
 ## Prérequis
 
-- **PhotoCraft** avec `photocraft-cli` (testé avec **0.5.0**) ; voir [Plateformes](#plateformes)
+- **PhotoCraft** avec `photocraft-cli` (testé avec **0.23.1**) ; voir [Plateformes](#plateformes)
 - Node.js ≥ 20 (fourni avec Claude Desktop pour les installations `.mcpb`)
 
 ## Installation
@@ -164,7 +164,7 @@ npm run pack:codex  # zip de plugin pour Codex
 Test Linux dans Docker (décompressez d'abord `photocraft-<version>-linux-x86_64.tar.gz`) :
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/photocraft-0.5.0-linux-x86_64:/opt/photocraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/chemin/vers/photocraft-0.23.1-linux-x86_64:/opt/photocraft:ro" -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Licence
