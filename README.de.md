@@ -29,7 +29,7 @@ Schwesterprojekt von [filmcraft-mcp-server](https://github.com/jhonsu01/filmcraf
 
 | System | Zu installierendes PhotoCraft-Paket | Wo der Server es findet (ohne Einrichtung) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI oder portables Zip | `C:\Program Files\PhotoCraft`, `%LOCALAPPDATA%\Programs\PhotoCraft`, `PATH` | ✅ Geprüft (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI oder portables Zip | `C:\Program Files\PhotoCraft`, `C:\Program Files\ArtCraft\PhotoCraft`, `%LOCALAPPDATA%\Programs\PhotoCraft`, `PATH` | ✅ Geprüft (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` oder `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/photocraft/bin`, `~/.local/bin`, `PATH` | ✅ Geprüft (Debian 12, ohne Oberfläche) |
 | **macOS** 11+ (Apple Silicon und Intel) | `.dmg` (die App) **plus** `photocraft-cli-<Version>-macos-universal.zip` | `/Applications/PhotoCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Unterstützt, noch nicht auf einem Mac getestet |
 

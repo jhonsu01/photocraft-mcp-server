@@ -29,7 +29,7 @@
 
 | OS | 설치할 PhotoCraft 패키지 | 서버가 자동으로 찾는 위치(설정 불필요) | 상태 |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI 또는 포터블 zip | `C:\Program Files\PhotoCraft`, `%LOCALAPPDATA%\Programs\PhotoCraft`, `PATH` | ✅ 검증됨 (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI 또는 포터블 zip | `C:\Program Files\PhotoCraft`, `C:\Program Files\ArtCraft\PhotoCraft`, `%LOCALAPPDATA%\Programs\PhotoCraft`, `PATH` | ✅ 검증됨 (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` 또는 `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/photocraft/bin`, `~/.local/bin`, `PATH` | ✅ 검증됨 (Debian 12, 화면 없음) |
 | **macOS** 11+ (Apple 실리콘 및 Intel) | `.dmg`(앱) **와** `photocraft-cli-<버전>-macos-universal.zip` | `/Applications/PhotoCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 지원, 아직 Mac에서 테스트하지 않음 |
 
